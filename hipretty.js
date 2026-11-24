@@ -3953,6 +3953,45 @@
 
   var cutsDatabase = [
   {
+    "id": "4748",
+    "cutNum": "#4748",
+    "title": "Срез #4748 (65 см / 144 гр)",
+    "cat": "wave",
+    "badge": "Природная волна",
+    "length": 65,
+    "weight": "144 гр",
+    "price": "77 760 ₽",
+    "img": "https://cdn.jsdelivr.net/gh/snesterov/hipretty-web@main/cuts/cut_4748.jpg",
+    "tgUrl": "https://t.me/hi_pretty/4748",
+    "desc": "Подбор волос и запись на наращивание ТУТ  Канал с детскими волосами  Природная волна, легкая пористость, мягкий и воздушный   #N20 65 см 144 гр  77.760"
+  },
+  {
+    "id": "4738",
+    "cutNum": "#4738",
+    "title": "Срез #4738 (62 см / 118 гр)",
+    "cat": "wave",
+    "badge": "Природная волна",
+    "length": 62,
+    "weight": "118 гр",
+    "price": "63 720 ₽",
+    "img": "https://cdn.jsdelivr.net/gh/snesterov/hipretty-web@main/cuts/cut_4738.jpg",
+    "tgUrl": "https://t.me/hi_pretty/4738",
+    "desc": "Подбор волос и запись на наращивание ТУТ  Канал с детскими волосами  Воздушный мягкий детский хвостик с выгоревшими кончиками и легкой волной  #N31 62 см 118 гр  63.720"
+  },
+  {
+    "id": "4729",
+    "cutNum": "#4729",
+    "title": "Срез #4729 (80 см / 147 гр)",
+    "cat": "wave",
+    "badge": "Природная волна",
+    "length": 80,
+    "weight": "147 гр",
+    "price": "79 380 ₽",
+    "img": "https://cdn.jsdelivr.net/gh/snesterov/hipretty-web@main/cuts/cut_4729.jpg",
+    "tgUrl": "https://t.me/hi_pretty/4729",
+    "desc": "Подбор волос и запись на наращивание ТУТ  Канал с детскими волосами  Пористый, с легкой природной волной, воздушный  #N38 80 см 147 гр  79.380"
+  },
+  {
     "id": "4691",
     "cutNum": "#1618",
     "title": "Срез #1618 (59 см / 135 гр)",
