@@ -3953,6 +3953,32 @@
 
   var cutsDatabase = [
   {
+    "id": "4711",
+    "cutNum": "#4711",
+    "title": "Срез #4711 (68 см / 98 гр)",
+    "cat": "wave",
+    "badge": "Природная волна",
+    "length": 68,
+    "weight": "98 гр",
+    "price": "52 920 ₽",
+    "img": "https://cdn.jsdelivr.net/gh/snesterov/hipretty-web@main/cuts/cut_4711.jpg",
+    "tgUrl": "https://t.me/hi_pretty/4711",
+    "desc": "Подбор волос и запись на наращивание ТУТ  Канал с детскими волосами   Природная волна, волосинка между тонкой и средней, две длины, отлично подойдет для наращивания каскада    #N36 57-68 см 98 гр  52.920"
+  },
+  {
+    "id": "4702",
+    "cutNum": "#4702",
+    "title": "Срез #4702 (61 см / 95 гр)",
+    "cat": "silk",
+    "badge": "Премиум шелк",
+    "length": 61,
+    "weight": "95 гр",
+    "price": "51 300 ₽",
+    "img": "https://cdn.jsdelivr.net/gh/snesterov/hipretty-web@main/cuts/cut_4702.jpg",
+    "tgUrl": "https://t.me/hi_pretty/4702",
+    "desc": "Подбор волос и запись на наращивание ТУТ  Канал с детскими волосами   Мягкий блестящий, с выгоревшими кончиками   #N35 61 см 95 гр  51.300"
+  },
+  {
     "id": "4748",
     "cutNum": "#4748",
     "title": "Срез #4748 (65 см / 144 гр)",
@@ -4619,30 +4645,6 @@
     "img": "https://cdn.jsdelivr.net/gh/snesterov/hipretty-web@main/cuts/cut_4249.jpg",
     "tgUrl": "https://t.me/hi_pretty/4249",
     "desc": "Детские срезы,выкрашены из славянских,русых хвостиков • Вычесаны от коротышей,подрезаны до густых концов • Волосинка нежная,мягкая,есть легкая волна"
-  },
-  {
-    "id": "4231",
-    "cutNum": "#770",
-    "title": "Срез #770 (50 см / 140 гр)",
-    "cat": "silk",
-    "length": 50,
-    "weight": "140 гр",
-    "price": "48 240 ₽",
-    "img": "https://cdn.jsdelivr.net/gh/snesterov/hipretty-web@main/cuts/cut_4231.jpg",
-    "tgUrl": "https://t.me/hi_pretty/4231",
-    "desc": "Пористые,воздушные детские хвостики • Не жесткие,мягкие,волосинка между тонкой и средней • Идеально придадут желаемый обьем,маленьким количеством грамм в наращивании"
-  },
-  {
-    "id": "4221",
-    "cutNum": "#1255",
-    "title": "Срез #1255 (62 см / 211 гр)",
-    "cat": "silk",
-    "length": 62,
-    "weight": "211 гр",
-    "price": "131 643 ₽",
-    "img": "https://cdn.jsdelivr.net/gh/snesterov/hipretty-web@main/cuts/cut_4221.jpg",
-    "tgUrl": "https://t.me/hi_pretty/4221",
-    "desc": "#1255 • Детский воздушный хвостик • Слегка пористый,не жесткий"
   }
 ];
 
