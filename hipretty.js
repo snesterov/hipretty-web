@@ -3953,6 +3953,19 @@
 
   var cutsDatabase = [
   {
+    "id": "4757",
+    "cutNum": "#1615",
+    "title": "Срез #1615 (54 см / 110 гр)",
+    "cat": "silk",
+    "badge": "Премиум шелк",
+    "length": 54,
+    "weight": "110 гр",
+    "price": "от 45 000 ₽",
+    "img": "https://cdn.jsdelivr.net/gh/snesterov/hipretty-web@main/cuts/cut_4757.jpg",
+    "tgUrl": "https://t.me/hi_pretty/4757",
+    "desc": "Подбор волос и запись на наращивание ТУТ  Канал с детскими волосами  Канал с окрашенными волосами ПРЕМИУМ   Природный оттенок и структура   #1615.1  54 см в кудре и 65 в вытянутом 168 грамм  Тон 6-7  94000"
+  },
+  {
     "id": "4711",
     "cutNum": "#4711",
     "title": "Срез #4711 (68 см / 98 гр)",
@@ -4633,18 +4646,6 @@
     "img": "https://cdn.jsdelivr.net/gh/snesterov/hipretty-web@main/cuts/cut_4258.jpg",
     "tgUrl": "https://t.me/hi_pretty/4258",
     "desc": "Шелковые,маслянистые,нежнейшие,гладкие • #1247 65см/181гр - 113.750 • #1249 65см/144гр - 60.000"
-  },
-  {
-    "id": "4249",
-    "cutNum": "#1386",
-    "title": "Срез #1386 (60 см / 100 гр)",
-    "cat": "wave",
-    "length": 60,
-    "weight": "100 гр",
-    "price": "84 750 ₽",
-    "img": "https://cdn.jsdelivr.net/gh/snesterov/hipretty-web@main/cuts/cut_4249.jpg",
-    "tgUrl": "https://t.me/hi_pretty/4249",
-    "desc": "Детские срезы,выкрашены из славянских,русых хвостиков • Вычесаны от коротышей,подрезаны до густых концов • Волосинка нежная,мягкая,есть легкая волна"
   }
 ];
 
