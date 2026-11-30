@@ -8745,6 +8745,32 @@
 
   var dyedCutsDatabase = [
   {
+    "id": "1834",
+    "cutNum": "#33",
+    "title": "Срез #33 (55 см / 114 гр)",
+    "cat": "straight",
+    "badge": "Прямой шелк",
+    "length": 55,
+    "weight": "114 гр",
+    "price": "21 090 ₽",
+    "img": "https://cdn.jsdelivr.net/gh/snesterov/hipretty-web@main/cuts/cut_dyed_1834.jpg",
+    "tgUrl": "https://t.me/volosy_hi_pretty/1834",
+    "desc": "Подбор волос и запись на наращивание ТУТ  Канал с детскими волосами  Премиум   #1737  Идеально прямой, подстрижен до густоты, шелковый   55 см 114 гр  21.090"
+  },
+  {
+    "id": "1825",
+    "cutNum": "#33",
+    "title": "Срез #33 (58 см / 112 гр)",
+    "cat": "blond",
+    "badge": "Премиум шелк",
+    "length": 58,
+    "weight": "112 гр",
+    "price": "19 600 ₽",
+    "img": "https://cdn.jsdelivr.net/gh/snesterov/hipretty-web@main/cuts/cut_dyed_1825.jpg",
+    "tgUrl": "https://t.me/volosy_hi_pretty/1825",
+    "desc": "Подбор волос и запись на наращивание ТУТ  Канал с детскими волосами  Премиум   #1486  Мягкий шелковистый хвостик, волосинка между тонкой и средней   58 см 112 гр  19.600"
+  },
+  {
     "id": "1819",
     "cutNum": "#33",
     "title": "Срез #33 (55 см / 111 гр)",
