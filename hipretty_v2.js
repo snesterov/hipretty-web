@@ -8745,6 +8745,45 @@
 
   var dyedCutsDatabase = [
   {
+    "id": "1960",
+    "cutNum": "#33",
+    "title": "Срез #33 (49 см / 132 гр)",
+    "cat": "straight",
+    "badge": "Прямой шелк",
+    "length": 49,
+    "weight": "132 гр",
+    "price": "от 17 500 ₽",
+    "img": "https://cdn.jsdelivr.net/gh/snesterov/hipretty-web@main/cuts/cut_dyed_1960.jpg",
+    "tgUrl": "https://t.me/volosy_hi_pretty/1960",
+    "desc": "Подбор волос и запись на наращивание ТУТ  Канал с детскими волосами  Премиум   #1724  Идеально прямой холодный блонд, слегка пористый  49 см 132 гр"
+  },
+  {
+    "id": "1951",
+    "cutNum": "#33",
+    "title": "Срез #33 (48 см / 130 гр)",
+    "cat": "wave",
+    "badge": "Природная волна",
+    "length": 48,
+    "weight": "130 гр",
+    "price": "от 17 500 ₽",
+    "img": "https://cdn.jsdelivr.net/gh/snesterov/hipretty-web@main/cuts/cut_dyed_1951.jpg",
+    "tgUrl": "https://t.me/volosy_hi_pretty/1951",
+    "desc": "Подбор волос и запись на наращивание ТУТ  Канал с детскими волосами  Премиум   #1733  Легкая волна, холодный оттенок  48 см 130 гр"
+  },
+  {
+    "id": "1942",
+    "cutNum": "#33",
+    "title": "Срез #33 (48 см / 120 гр)",
+    "cat": "straight",
+    "badge": "Прямой шелк",
+    "length": 48,
+    "weight": "120 гр",
+    "price": "от 17 500 ₽",
+    "img": "https://cdn.jsdelivr.net/gh/snesterov/hipretty-web@main/cuts/cut_dyed_1942.jpg",
+    "tgUrl": "https://t.me/volosy_hi_pretty/1942",
+    "desc": "Подбор волос и запись на наращивание ТУТ  Канал с детскими волосами  Премиум   #1281  Идеально прямой, гладкий с плотным кончиком  48 см 120 гр"
+  },
+  {
     "id": "1834",
     "cutNum": "#33",
     "title": "Срез #33 (55 см / 114 гр)",
