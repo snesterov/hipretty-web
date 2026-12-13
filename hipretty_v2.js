@@ -8043,6 +8043,32 @@
 
   var cutsDatabase = [
   {
+    "id": "4848",
+    "cutNum": "#1620",
+    "title": "Срез #1620 (44 см / 85 гр)",
+    "cat": "silk",
+    "badge": "Премиум шелк",
+    "length": 44,
+    "weight": "85 гр",
+    "price": "74 000 ₽",
+    "img": "https://cdn.jsdelivr.net/gh/snesterov/hipretty-web@main/cuts/cut_4848.jpg",
+    "tgUrl": "https://t.me/hi_pretty/4848",
+    "desc": "Подбор волос и запись на наращивание ТУТ  Канал с детскими волосами   Шелковый, мягкий, детский неокрашенный   #1620 44 см 85 гр  74.000"
+  },
+  {
+    "id": "4847",
+    "cutNum": "#4847",
+    "title": "Срез #4847 (60 см / 110 гр)",
+    "cat": "silk",
+    "badge": "Премиум шелк",
+    "length": 60,
+    "weight": "110 гр",
+    "price": "от 45 000 ₽",
+    "img": "https://cdn.jsdelivr.net/gh/snesterov/hipretty-web@main/cuts/cut_4847.jpg",
+    "tgUrl": "https://t.me/hi_pretty/4847",
+    "desc": "65000✅"
+  },
+  {
     "id": "4841",
     "cutNum": "#1825",
     "title": "Срез #1825 (60 см / 110 гр)",
@@ -8869,30 +8895,6 @@
     "img": "https://cdn.jsdelivr.net/gh/snesterov/hipretty-web@main/cuts/cut_4276.jpg",
     "tgUrl": "https://t.me/hi_pretty/4276",
     "desc": "#1378 • Детский русский срез • Окрашен в щадящей технике без потери качества волос"
-  },
-  {
-    "id": "4271",
-    "cutNum": "#1387",
-    "title": "Срез #1387 (66 см / 86 гр)",
-    "cat": "silk",
-    "length": 66,
-    "weight": "86 гр",
-    "price": "48 400 ₽",
-    "img": "https://cdn.jsdelivr.net/gh/snesterov/hipretty-web@main/cuts/cut_4271.jpg",
-    "tgUrl": "https://t.me/hi_pretty/4271",
-    "desc": "Детские,шелковые,нежнейшие хвостики • #1387 66см/86гр - 48.400 • #1555 68см/140гр - 190.000"
-  },
-  {
-    "id": "4263",
-    "cutNum": "#1436",
-    "title": "Срез #1436 (50 см / 107 гр)",
-    "cat": "wave",
-    "length": 50,
-    "weight": "107 гр",
-    "price": "41 000 ₽",
-    "img": "https://cdn.jsdelivr.net/gh/snesterov/hipretty-web@main/cuts/cut_4263.jpg",
-    "tgUrl": "https://t.me/hi_pretty/4263",
-    "desc": "#1436 • Детский шелк • Природная волна,волосинка между тонкой и средней,есть выгоревшие прядки"
   }
 ];
 
