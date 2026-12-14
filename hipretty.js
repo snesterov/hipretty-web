@@ -3953,6 +3953,19 @@
 
   var cutsDatabase = [
   {
+    "id": "4862",
+    "cutNum": "#1836",
+    "title": "Срез #1836 (70 см / 290 гр)",
+    "cat": "silk",
+    "badge": "Премиум шелк",
+    "length": 70,
+    "weight": "290 гр",
+    "price": "от 45 000 ₽",
+    "img": "https://cdn.jsdelivr.net/gh/snesterov/hipretty-web@main/cuts/cut_4862.jpg",
+    "tgUrl": "https://t.me/hi_pretty/4862",
+    "desc": "Подбор волос и запись на наращивание ТУТ  Канал с детскими волосами   Шелковый, мягкий, тонкий  неокрашенный, плотный кончик  Тон 8, золотистый   #1836 70 см 290 гр  330500"
+  },
+  {
     "id": "4848",
     "cutNum": "#1620",
     "title": "Срез #1620 (44 см / 85 гр)",
@@ -4793,18 +4806,6 @@
     "img": "https://cdn.jsdelivr.net/gh/snesterov/hipretty-web@main/cuts/cut_4291.jpg",
     "tgUrl": "https://t.me/hi_pretty/4291",
     "desc": "Подбор волос и запись на наращивание ТУТ  Канал с детскими волосами  #1556  Детский срез Тонкая волосинка,шелковый,нежнейший   80 см 174 гр 275.000"
-  },
-  {
-    "id": "4276",
-    "cutNum": "#1378",
-    "title": "Срез #1378 (50 см / 80 гр)",
-    "cat": "silk",
-    "length": 50,
-    "weight": "80 гр",
-    "price": "47 200 ₽",
-    "img": "https://cdn.jsdelivr.net/gh/snesterov/hipretty-web@main/cuts/cut_4276.jpg",
-    "tgUrl": "https://t.me/hi_pretty/4276",
-    "desc": "#1378 • Детский русский срез • Окрашен в щадящей технике без потери качества волос"
   }
 ];
 
