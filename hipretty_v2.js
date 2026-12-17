@@ -8944,6 +8944,19 @@
 
   var dyedCutsDatabase = [
   {
+    "id": "2005",
+    "cutNum": "#33",
+    "title": "Срез #33 (61 см / 176 гр)",
+    "cat": "wave",
+    "badge": "Природная волна",
+    "length": 61,
+    "weight": "176 гр",
+    "price": "83 100 ₽",
+    "img": "https://cdn.jsdelivr.net/gh/snesterov/hipretty-web@main/cuts/cut_dyed_2005.jpg",
+    "tgUrl": "https://t.me/volosy_hi_pretty/2005",
+    "desc": "Подбор волос и запись на наращивание ТУТ  Канал с детскими волосами   Мягкий блестящий детский срез, с тонкой волосинкой и легкой волной по всей длине   #1600 61 см   176 гр  83.100"
+  },
+  {
     "id": "1993",
     "cutNum": "#33",
     "title": "Срез #33 (46 см / 75 гр)",
