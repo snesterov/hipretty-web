@@ -3953,6 +3953,19 @@
 
   var cutsDatabase = [
   {
+    "id": "4900",
+    "cutNum": "#4900",
+    "title": "Срез #4900 (60 см / 110 гр)",
+    "cat": "silk",
+    "badge": "Премиум шелк",
+    "length": 60,
+    "weight": "110 гр",
+    "price": "от 45 000 ₽",
+    "img": "https://cdn.jsdelivr.net/gh/snesterov/hipretty-web@main/cuts/cut_4900.jpg",
+    "tgUrl": "https://t.me/hi_pretty/4900",
+    "desc": "Девушки, осталось одно окно на 28.12 в 18:00 к Диане🌸   @hi_pretty_manager"
+  },
+  {
     "id": "4894",
     "cutNum": "#4894",
     "title": "Срез #4894 (57 см / 186 гр)",
@@ -4834,18 +4847,6 @@
     "img": "https://cdn.jsdelivr.net/gh/snesterov/hipretty-web@main/cuts/cut_4306.jpg",
     "tgUrl": "https://t.me/hi_pretty/4306",
     "desc": "#1554   Детский нежный,натуральный блонд Тонкая волосинка  Природная легкая волна   8 тон,есть выгоревшие прядки 9 и 10 тона  54 см 115 гр 158.400"
-  },
-  {
-    "id": "4301",
-    "cutNum": "#1232",
-    "title": "Срез #1232 (91 см / 169 гр)",
-    "cat": "silk",
-    "length": 91,
-    "weight": "169 гр",
-    "price": "от 45 000 ₽",
-    "img": "https://cdn.jsdelivr.net/gh/snesterov/hipretty-web@main/cuts/cut_4301.jpg",
-    "tgUrl": "https://t.me/hi_pretty/4301",
-    "desc": "Подбор волос и запись на наращивание ТУТ  Канал с детскими волосами  #1232  Детский шелк,волосок как паутинка,очень редко бывает в такой длине   Что бы уплотнить концы хвостик можно перетянуть по длинам и нарастить обратным каскадом   Такую работу выполнят наши мастера в студии  "
   }
 ];
 
