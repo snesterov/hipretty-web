@@ -8947,6 +8947,32 @@
 
   var dyedCutsDatabase = [
   {
+    "id": "2204",
+    "cutNum": "#33",
+    "title": "Срез #33 (67 см / 67 гр)",
+    "cat": "blond",
+    "badge": "Премиум шелк",
+    "length": 67,
+    "weight": "67 гр",
+    "price": "17 420 ₽",
+    "img": "https://cdn.jsdelivr.net/gh/snesterov/hipretty-web@main/cuts/cut_dyed_2204.jpg",
+    "tgUrl": "https://t.me/volosy_hi_pretty/2204",
+    "desc": "1137 • 67 см • 67 гр • 17 420 ₽ 1354 • 67 см • 101 гр • 26 260 ₽ 1508 • 67 см • 113 гр • 30 510 ₽ 1347 • 67 см • 54 гр • 14 040 ₽ 1640 • 66 см • 119 гр • 30 940 ₽ 1358 • 68 см • 104 гр • 27 040 ₽"
+  },
+  {
+    "id": "2198",
+    "cutNum": "#33",
+    "title": "Срез #33 (65 см / 117 гр)",
+    "cat": "blond",
+    "badge": "Премиум шелк",
+    "length": 65,
+    "weight": "117 гр",
+    "price": "30 420 ₽",
+    "img": "https://cdn.jsdelivr.net/gh/snesterov/hipretty-web@main/cuts/cut_dyed_2198.jpg",
+    "tgUrl": "https://t.me/volosy_hi_pretty/2198",
+    "desc": "1536 • 65 см • 117 гр • 30 420 ₽ 1355 • 66 см • 106 гр • 27 560 ₽ 1338 • 67 см • 166 гр • 43 160 ₽ 1348 • 67 см • 132 гр • 34 320 ₽ 1524 • 68 см • 117 гр • 30 420 ₽"
+  },
+  {
     "id": "2192",
     "cutNum": "#33",
     "title": "Срез #33 (60 см / 110 гр)",
